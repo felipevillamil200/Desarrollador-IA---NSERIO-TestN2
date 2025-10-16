@@ -1,0 +1,40 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Relativity Releases FAQ Chatbot</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Relativity Releases – FAQ Chatbot</h1>
+      <p>Responde exclusivamente con información de <a href="https://help.relativity.com/RelativityOne/Content/What_s_New/Release_notes.htm" target="_blank" rel="noreferrer">las notas oficiales</a>.</p>
+    </header>
+    <main id="chat">
+      <div class="message bot">
+        ¡Hola! Pregúntame sobre los lanzamientos de Relativity. Si no encuentro la respuesta, te pediré tus datos de contacto para darte seguimiento.
+      </div>
+    </main>
+    <form id="ask-form" autocomplete="off">
+      <input id="question" type="text" placeholder="Escribe tu pregunta aquí..." />
+      <button type="submit">Enviar</button>
+    </form>
+
+    <section id="contact-section" class="hidden">
+      <h2>¿Necesitas más ayuda? Déjanos tu contacto</h2>
+      <form id="contact-form" autocomplete="off">
+        <input id="name" placeholder="Nombre completo" />
+        <input id="email" placeholder="Correo electrónico" />
+        <input id="organization" placeholder="Organización / Empresa" />
+        <input type="hidden" id="user_question_hidden" />
+        <button type="submit">Enviar contacto</button>
+      </form>
+      <p class="hint">Se guardará en un CSV con marca de tiempo. Puedes <a href="/download/submissions.csv" target="_blank" rel="noreferrer">descargarlo aquí</a>.</p>
+    </section>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
